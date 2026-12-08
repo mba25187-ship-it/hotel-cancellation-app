@@ -1,0 +1,33 @@
+{
+  "model_name": "Random Forest (Original)",
+  "all_models": {
+    "Random Forest (Original)": {
+      "Accuracy": 0.8174,
+      "Precision": 0.7609,
+      "Recall": 0.478,
+      "F1-score": 0.5871,
+      "ROC-AUC": 0.8828
+    },
+    "AdaBoost (Original)": {
+      "Accuracy": 0.8337,
+      "Precision": 0.7225,
+      "Recall": 0.6297,
+      "F1-score": 0.6729,
+      "ROC-AUC": 0.8888
+    },
+    "Random Forest (Synthetic)": {
+      "Accuracy": 0.7284,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1-score": 0.0,
+      "ROC-AUC": 0.655
+    },
+    "AdaBoost (Synthetic)": {
+      "Accuracy": 0.7271,
+      "Precision": 0.4094,
+      "Recall": 0.0112,
+      "F1-score": 0.0218,
+      "ROC-AUC": 0.5895
+    }
+  }
+}
